@@ -1,6 +1,7 @@
 import streamlit as st
-import joblib
 import numpy as np
+import joblib
+
 
 # Load trained model (pkl must be in same repo)
 model = joblib.load("Loan_Approval_model.pkl")
